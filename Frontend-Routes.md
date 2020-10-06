@@ -25,12 +25,64 @@
     * NavBar
 
 
-#/users/id
+# /users/id
 
-#users/gear/id
+* Components
+
+    * NavBar
+
+    * Profile
+    
+      * Gear
+
+      * Influences
+
+      * Projects
+
+      * Skills
+
+      * Space
+
+      * Trades
 
 
-#gear/id
+# /users/gear/id
 
+* Components
+
+    * NavBar
+
+
+# /gear/id
+
+* Components
+
+    * NavBar
+
+
+# /browse/gear/all
+
+* Components
+
+    * NavBar
+
+    * Filter Bar
+
+    * UserGearList
+
+      * UserGearPanel
+
+
+# /browse/gear/<query>
+
+* Components
+
+    * NavBar
+
+    * Filter Bar
+
+    * GearList
+
+      * GearPanel
 
 
