@@ -43,6 +43,8 @@
 
       * Space
 
+      * Wishlist
+
       * Trades
 
 
