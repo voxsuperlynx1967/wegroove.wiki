@@ -15,4 +15,3 @@ WeGroove
 * As long as a user is signed in, they will have the ability to browse gear - at the very least, they will be able to browse all gear in their geographic area
   * View gear
   * Like gear/add to wishlist
-  * Initiate trade
